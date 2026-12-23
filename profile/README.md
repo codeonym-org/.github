@@ -1,6 +1,6 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=160&section=header&text=codeonym&fontSize=52&fontAlignY=38&desc=Software%20%26%20AI%20agent%20systems%2C%20engineered%20for%20production&descAlignY=58&animation=fadeIn&fontColor=ffffff)
+![codeonym-org: software and AI agent systems, engineered for production](https://raw.githubusercontent.com/codeonym-org/codeonym-brand/main/orgs/svg/codeonym-org-banner.svg)
 
 **Production-grade software and AI agent systems — from personal ventures to professional engagements.**
 
@@ -39,10 +39,8 @@ Interested in a collaboration or an engagement? Reach out via [email](mailto:bou
 
 <div align="center">
 
-[![Founder](https://img.shields.io/badge/Founder-codeonym-6C63FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codeonym)
-[![Portfolio](https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio.codeonym.work/)
+[![Founder](https://img.shields.io/badge/Founder-codeonym-141416?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codeonym)
+[![Portfolio](https://img.shields.io/badge/Portfolio-141416?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio.codeonym.work/)
 [![Open Source](https://img.shields.io/badge/Open_Source-codeonym--oss-1C3C3C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codeonym-oss)
 
 </div>
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=90&section=footer)
